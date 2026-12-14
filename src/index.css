@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Space Mono", monospace;
+
+  --color-ivory: #F4F1EA;
+  --color-ivory-deep: #EAE5DB;
+  --color-obsidian: #111111;
+  --color-charcoal: #2B2A27;
+  --color-stone: #7A746A;
+  --color-sand: #D8D1C5;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F4F1EA;
+    color: #111111;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #F4F1EA;
+    color: #111111;
+    overflow-x: hidden;
+  }
+}
+
+.font-editorial {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-grotesk {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-index {
+  font-family: "Space Mono", monospace;
+}
+
+/* Luxury image blend for white-studio editorial & ghost-mannequin cutouts on warm ivory */
+.blend-ivory {
+  mix-blend-mode: multiply;
+}
+
+/* Perspective container for 3D showroom cards and garments */
+.perspective-1400 {
+  perspective: 1400px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* Subtle horizontal scrollbar hiding for The Rail */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Floating ambient keyframe for subtle showroom drift */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(0.6deg);
+  }
+}
+
+@keyframes floatSlowReverse {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(9px) rotate(-0.6deg);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6.5s ease-in-out infinite;
+}
+
+.animate-float-reverse {
+  animation: floatSlowReverse 7.2s ease-in-out infinite;
+}
+
+/* Editorial hairlines */
+.hairline {
+  border-color: rgba(17, 17, 17, 0.12);
+}
